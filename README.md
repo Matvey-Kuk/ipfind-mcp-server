@@ -1,4 +1,5 @@
 # IP Find MCP Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/ipfind/ipfind-mcp-server)](https://archestra.ai/mcp-catalog/ipfind__ipfind-mcp-server)
 
 A Model Context Protocol server that enables AI assistants to use IP Find. 
 
